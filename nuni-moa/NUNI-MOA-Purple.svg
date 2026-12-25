@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <title>누니모아</title>
+  <desc>겹쳐진 메모지와 우측 하단의 누니 로고를 결합한 메모 서비스 심벌.</desc>
+  <defs>
+    <linearGradient id="back" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#C39AFF"/><stop offset="1" stop-color="#8750DB"/>
+    </linearGradient>
+    <linearGradient id="paper" x1="0" y1="0" x2=".9" y2="1">
+      <stop stop-color="#F2E8FF"/><stop offset=".55" stop-color="#E1CAFF"/><stop offset="1" stop-color="#CCA6FF"/>
+    </linearGradient>
+    <linearGradient id="fold" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#FAF5FF"/><stop offset="1" stop-color="#EDDFFF"/>
+    </linearGradient>
+    <linearGradient id="foldShadow" x1="0" y1="0" x2=".8" y2=".8">
+      <stop stop-color="#9861E4" stop-opacity=".27"/><stop offset="1" stop-color="#9861E4" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="nuni" x1=".2" y1="0" x2=".8" y2="1">
+      <stop stop-color="#B68AFF"/><stop offset=".5" stop-color="#9250EB"/><stop offset="1" stop-color="#5D22C6"/>
+    </linearGradient>
+    <radialGradient id="dot" cx=".45" cy=".35" r=".72">
+      <stop stop-color="#FCF8FF"/><stop offset=".2" stop-color="#E4D2FF"/><stop offset=".52" stop-color="#C39AFF"/><stop offset=".82" stop-color="#9B5AF0"/><stop offset="1" stop-color="#7227D4"/>
+    </radialGradient>
+    <path id="nuni-body" d="M0 506 C0 321 150 171 334 171 C519 171 668 321 668 506 L668 690 C668 745 742 745 742 690 L742 400 C742 316 804 255 883 255 C962 255 1024 316 1024 400 L1024 695 C1024 871 881 1013 706 1013 C529 1013 384 871 384 695 L384 506 C384 438 282 438 282 506 L282 872 C282 950 219 1013 141 1013 C63 1013 0 950 0 872 Z"/>
+  </defs>
+  <!-- Second memo -->
+  <rect x="70" y="69" width="758" height="817" rx="118" fill="url(#back)" transform="rotate(-7 449 477)"/>
+  <!-- Front paper -->
+  <path d="M220 111 H689 Q713 111 731 129 L898 273 Q923 296 923 339 V816 Q923 956 784 956 H178 Q45 956 45 823 V280 Q45 111 220 111 Z" fill="url(#paper)" stroke="#C2A0F3" stroke-width="6"/>
+  <!-- Peeled corner -->
+  <path d="M689 111 Q720 108 735 122 L909 282 Q922 296 923 339 L771 302 Q707 285 701 236 Z" fill="url(#foldShadow)"/>
+  <path d="M689 111 Q719 111 735 129 L898 273 Q921 294 923 323 Q899 296 867 290 L766 266 Q715 252 711 204 L703 141 Q701 120 689 111 Z" fill="url(#fold)"/>
+  <path d="M181 302H681 M167 426H602 M151 550H507" fill="none" stroke="#6B36A6" stroke-width="52" stroke-linecap="round"/>
+  <!-- NUNI logo, 2/3 of the total visual width, on top of the front memo -->
+  <g transform="translate(321 355) scale(.594)" stroke-linecap="round" stroke-linejoin="round">
+    <use xlink:href="#nuni-body" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="36"/>
+    <circle cx="883" cy="141" r="141" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="36"/>
+    <use xlink:href="#nuni-body" fill="url(#nuni)"/>
+    <circle cx="883" cy="141" r="141" fill="url(#dot)"/>
+  </g>
+</svg>
