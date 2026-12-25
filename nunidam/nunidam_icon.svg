@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-label="Nunidam icon with original nuni symbol blue">
+  <defs>
+    <linearGradient id="photoSky_blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#69C6FF"/>
+      <stop offset="58%" stop-color="#2F8DFF"/>
+      <stop offset="100%" stop-color="#0F61F2"/>
+    </linearGradient>
+    <linearGradient id="mountA_blue" x1="0" y1="0" x2="0.9" y2="1">
+      <stop offset="0%" stop-color="#ECF6FF"/>
+      <stop offset="100%" stop-color="#B9DCFF"/>
+    </linearGradient>
+    <linearGradient id="mountB_blue" x1="0" y1="0" x2="0.9" y2="1">
+      <stop offset="0%" stop-color="#B1D9FF"/>
+      <stop offset="100%" stop-color="#78B6FF"/>
+    </linearGradient>
+    <linearGradient id="ground_blue" x1="0" y1="0" x2="1" y2="0.2">
+      <stop offset="0%" stop-color="#D8ECFF"/>
+      <stop offset="100%" stop-color="#8CC7FF"/>
+    </linearGradient>
+    <radialGradient id="nuniGlow_blue" cx="50%" cy="50%" fx="50%" fy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="16%" stop-color="#F3FBFF"/>
+      <stop offset="38%" stop-color="#7AD2FF"/>
+      <stop offset="68%" stop-color="#1E9CFF"/>
+      <stop offset="100%" stop-color="#0273F5"/>
+    </radialGradient>
+    <filter id="shadow_blue" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="16" stdDeviation="18" flood-color="#000000" flood-opacity="0.18"/>
+    </filter>
+    <filter id="soft_blue" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#000000" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+
+  <!-- Main photo tile -->
+  <g filter="url(#shadow_blue)">
+    <rect x="54" y="120" width="748" height="706" rx="118" fill="#FFFFFF" stroke="#0273F5" stroke-width="18"/>
+    <clipPath id="clip_blue">
+      <rect x="80" y="146" width="696" height="654" rx="96"/>
+    </clipPath>
+    <g clip-path="url(#clip_blue)">
+      <rect x="80" y="146" width="696" height="654" rx="96" fill="url(#photoSky_blue)"/>
+      <path d="M80 146 L360 146 L80 425 Z" fill="#FFFFFF" opacity="0.14"/>
+      <path d="M84 585 C190 545 246 480 331 360 C408 253 463 275 560 423 C613 504 664 548 776 598 L776 800 L84 800 Z" fill="url(#mountA_blue)" opacity="0.98"/>
+      <path d="M420 544 C494 501 532 440 596 338 C651 249 693 286 776 430 L776 800 L420 800 Z" fill="url(#mountB_blue)" opacity="0.76"/>
+      <path d="M80 688 C188 650 298 654 406 686 C514 718 621 711 776 658 L776 800 L80 800 Z" fill="url(#ground_blue)" opacity="0.82"/>
+      <!-- sparkle instead of sun circle -->
+      <path d="M635 230 C647 258 669 280 697 292 C669 304 647 326 635 354 C623 326 601 304 573 292 C601 280 623 258 635 230 Z" fill="#FFFFFF" opacity="0.97"/>
+      <path d="M635 254 C642 271 656 285 673 292 C656 299 642 313 635 330 C628 313 614 299 597 292 C614 285 628 271 635 254 Z" fill="#E8F5FF" opacity="0.65"/>
+    </g>
+  </g>
+
+  <!-- Original nuni symbol, 30% larger than previous two-thirds version; anchored at lower right -->
+  <g filter="url(#soft_blue)" transform="translate(338 295) scale(0.6933333333) translate(-238 -233)">
+    <path fill="none" stroke="#0273F5" stroke-width="252" stroke-linecap="round" stroke-linejoin="round"
+          d="M364 1013 V686.5 A172.5 172.5 0 0 1 709 686.5 V853.5 A159.5 159.5 0 0 0 1028 853.5 V572"/>
+    <circle cx="1028" cy="359" r="126" fill="url(#nuniGlow_blue)"/>
+  </g>
+</svg>
